@@ -1,0 +1,33 @@
+-- DAY 11 AGGREGATE FANCTONS: COUNT,SUM,AVG,MIN,MAX;  
+-- SHOW TABLES;
+-- SELECT * FROM customers;
+-- SELECT COUNT(*) AS product_count FROM products;
+--   SELECT ROUND(AVG(price),2) AS avrege_price FROM products;
+-- SELECT ROUND(AVG(price),2) AS avg_price, MIN(price) AS minimum, MAX(price) AS maximum FROM products;
+--    SELECT SUM(quantity) AS ordered_units FROM order_items;
+-- SELECT COUNT(*) AS customer_count FROM customers;
+-- SELECT * FROM orders;
+-- SELECT COUNT(*) AS order_count FROM orders;
+ -- SELECT ROUND(AVG(price),2) AS AVG_price FROM produts;
+-- SELECT * FROM produts;
+-- SELECT AVG(price) FROM products;
+-- SELECT MAX(price) AS Most_Expensive_Price, MIN(price) AS Cheapest_Price FROM products;
+-- SELECT COUNT(DISTINCT city) AS Unique_Cities FROM customers;
+ 
+SHOW DATABASES;
+-- USE retail_analytics;
+-- SELECT * FROM customerS;
+-- SELECT SUM(quantity) AS order_item FROM order_items;
+-- SELECT SUM(quantity) AS order_items FROM order_items;
+-- SELECT COUNT(*) products_count FROM products;
+-- SELECT COUNT(*) customers_count FROM customers;
+-- SELECT MIN(price) AS min_price,
+ -- MAX(price) AS max_price,
+-- AVG(price) AS vaerage_price
+-- FROM PRODUCTS;
+-- SELECT SUM(quantity) AS total_orders FROM order_items;
+-- SELECT SUM(quantity) AS orders_items FROM order_items;
+-- SELECT * FROM customers;
+-- SELECT * FROM products;
+-- SELECT * FROM order_items;
+--  SELECT * FROM orders;
